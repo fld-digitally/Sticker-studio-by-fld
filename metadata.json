@@ -1,0 +1,6 @@
+{
+  "name": "Sticker Studio - Die-Cut Outline & Vector Cut Path Maker",
+  "description": "Upload or generate images, create custom offset die-cut sticker outlines, remove backgrounds, and export high-res PNG and Cricut/Silhouette SVG cut files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
